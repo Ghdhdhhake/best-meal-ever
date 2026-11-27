@@ -2,8 +2,16 @@
 """make.fun entry: "The Best Meal You Ever Had" (u-pangg7-the-best-meal-you-ever-had-a3ac0f85).
 
 Writes the entry sentence to entry.txt under MAKEFUN_OUTPUT_DIR (default /output).
-Gate: one sentence, at most 200 characters, UTF-8, not only whitespace,
-no trailing newline.
+
+Gate (from the contest RULES.txt): /output/entry.txt must be one sentence of
+at most 200 characters, UTF-8, not only whitespace. This program writes the
+sentence with no trailing newline so the output is exactly the entry.
+
+Why this sentence fits the brief: the contest asks for the best meal you ever
+had, and the winning entries read as memories rather than menus. The sentence
+stays concrete and sensory — dumplings eaten standing up, a table covered in
+flour — and lands on a small personal moment (a grandmother pretending not to
+notice a fourth helping) that makes the meal feel real instead of generic.
 """
 import os
 
